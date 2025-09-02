@@ -7,7 +7,7 @@ body {
   height: 100vh;
 }
 .bodycover {
-  background-image: url(/beautiful-selective-focus-shot-crystal-ball-reflecting-breathtaking-sunset.jpg);
+  background-image: url(img/beautiful-selective-focus-shot-crystal-ball-reflecting-breathtaking-sunset.jpg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -232,4 +232,9 @@ form h5 {
   text-decoration: none;
   color: white;
   padding: 5px;
+  box-sizing: border-box;
+}
+.loginicons a:hover {
+  background-color: rgba(194, 199, 204, 0.575);
+  border: 1px solid black;
 }
